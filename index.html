@@ -285,24 +285,24 @@
 
 <footer id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <div>
+    <div class="reach">
+      <h2>Send Me a Message</h2>
+      <p>Working on something, or have a question about a project or paper? I’d like to hear about it.</p>
       <p class="mail"><a href="mailto:luv.udeshi@gmail.com">luv.udeshi@gmail.com</a></p>
       <p class="links"><a href="https://www.linkedin.com/in/luv-udeshi/">LinkedIn</a> <a href="https://github.com/luvudeshi">GitHub</a> <a href="https://devpost.com/luv-udeshi">Devpost</a></p>
-      <form id="message" aria-labelledby="message-title" hidden>
-        <h3 id="message-title">Or send me a message here</h3>
-        <div class="pair">
-          <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
-          <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
-        </div>
-        <label>Message <textarea name="message" rows="3" maxlength="1500" required></textarea></label>
-        <label class="trap" aria-hidden="true">Leave this empty <input name="botcheck" tabindex="-1" autocomplete="off"></label>
-        <div class="send">
-          <button type="submit">Send message</button>
-          <p id="sent" role="status"></p>
-        </div>
-      </form>
     </div>
+    <form id="message" hidden>
+      <div class="pair">
+        <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+      </div>
+      <label>Message <textarea name="message" rows="6" maxlength="1500" required></textarea></label>
+      <label class="trap" aria-hidden="true">Leave this empty <input name="botcheck" tabindex="-1" autocomplete="off"></label>
+      <div class="send">
+        <button type="submit">Send message</button>
+        <p id="sent" role="status"></p>
+      </div>
+    </form>
   </div>
 </footer>
 </body>
