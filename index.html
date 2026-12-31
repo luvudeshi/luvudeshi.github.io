@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luv Udeshi</title>
+<meta name="description" content="Luv Udeshi is a Turing Scholar studying computer science and mathematics at UT Austin. Experience, projects, research and awards.">
+<link rel="canonical" href="https://luvudeshi.me/">
+<meta property="og:title" content="Luv Udeshi">
+<meta property="og:description" content="Turing Scholar studying computer science and mathematics at UT Austin.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luvudeshi.me/">
+<meta property="og:image" content="https://luvudeshi.me/images/share.png">
+<meta name="theme-color" content="#0B5D45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="figure.js" defer></script>
+<script src="page.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#experience">Skip to content</a>
+
+<div class="bar" id="bar" inert>
+  <a class="home" href="#top">Luv Udeshi</a>
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#awards">Awards</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<header class="hero" id="top">
+  <div class="panel">
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="intro">
+      <img class="portrait" src="images/luv-udeshi.jpg" width="560" height="560" alt="Luv Udeshi in a suit and tie">
+      <h1>Luv Udeshi</h1>
+      <p>I’m a Turing Scholar studying computer science and mathematics at UT Austin. I’m a hackathon enthusiast and math researcher always working on something new, so feel free to reach out!</p>
+      <p class="links"><a href="mailto:luv.udeshi@gmail.com">Email</a> <a href="https://www.linkedin.com/in/luv-udeshi/">LinkedIn</a> <a href="https://github.com/luvudeshi">GitHub</a></p>
+    </div>
+  </div>
+  <div class="figure">
+    <img src="images/divisor-range.png" width="1800" height="1240" alt="A solid band that splits into finer and finer threads from left to right">
+    <span id="marker" hidden></span>
+    <input id="r" type="range" min="0" max="260" value="150" aria-label="Value of r" hidden>
+  </div>
+</header>
+<div class="caption">
+  <p><strong id="readout"></strong> The range of the divisor function σ<sub>−<i>r</i></sub> breaks into more pieces as <i>r</i> grows, but not steadily. <a href="/papers/unitary-zubrilina-numbers.pdf">My paper</a> proves that the count can go back down.</p>
+</div>
+
+<main>
+  <section id="experience" class="wrap">
+    <h2>Experience</h2>
+    <ul class="jobs">
+      <li>
+        <div class="brand uncircuit"><img src="images/logos/uncircuit.png" width="400" height="400" alt=""></div>
+        <h3>UnCircuit</h3>
+        <p class="role">AI Software Engineering Intern</p>
+        <p class="when">Summer 2026</p>
+        <p>Turned 2M+ gameplay events into candidate insights, and built a service that processes 5,000+ assessments a week.</p>
+      </li>
+      <li>
+        <div class="brand udeshi"><img src="images/logos/udeshi-solutions.svg" width="16" height="19" alt=""></div>
+        <h3><a href="https://udeshisolutions.com">Udeshi Solutions</a></h3>
+        <p class="role">Founder</p>
+        <p class="when">May 2026 to Present</p>
+        <p>Teach math, physics and CS to 20+ students, on a booking and payments platform I built.</p>
+      </li>
+      <li>
+        <div class="brand ross"><img src="images/logos/ross.png" width="152" height="152" alt=""></div>
+        <h3>Ross Mathematics Program</h3>
+        <p class="role">Junior Counselor</p>
+        <p class="when">Summers 2024 and 2025</p>
+        <p>Mentored students, graded proofs and gave lectures.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="education" class="wrap">
+    <h2>Education</h2>
+    <ul class="schools">
+      <li>
+        <img src="images/logos/ut.png" width="300" height="440" alt="">
+        <div>
+          <h3>University of Texas at Austin</h3>
+          <p class="role">B.S. Computer Science (Turing Scholars) and B.S. Mathematics</p>
+        </div>
+      </li>
+      <li>
+        <img src="images/logos/tj.png" width="163" height="189" alt="">
+        <h3>Thomas Jefferson High School for Science and Technology</h3>
+      </li>
+    </ul>
+  </section>
+
+  <section id="projects" class="band">
+    <div class="carousel" aria-roledescription="carousel" aria-label="Projects">
+      <div class="wrap head">
+        <h2>Projects</h2>
+        <div class="controls" hidden>
+          <div class="dots"></div>
+          <button type="button" class="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button type="button" class="pause" aria-label="Pause rotation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M9 6l9 6-9 6z"/></svg></button>
+        </div>
+      </div>
+      <ul class="track">
+        <li class="slide">
+          <a class="shot" href="https://dancefantasy.tech/" tabindex="-1" aria-hidden="true"><img src="images/dance-fantasy.jpg" width="1400" height="875" alt=""></a>
+          <div class="text">
+            <h3>Dance Fantasy</h3>
+            <p class="role">Grand Prize and SerpApi Track Winner, HackTX 2026</p>
+            <p>Turns any song into an original dance routine and scores your moves live by webcam. A beam search choreographs each routine to the beat.</p>
+            <p class="links"><a href="https://dancefantasy.tech/">Play Dance Fantasy</a> <a href="https://github.com/luvudeshi/dance-fantasy">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://udeshi-markets.vercel.app/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/udeshi-markets.jpg" width="1400" height="840" alt=""></a>
+          <div class="text">
+            <h3>Udeshi Markets</h3>
+            <p class="role">C++20 Matching Engine with Python Research Tools</p>
+            <p>A simulated stock exchange where trading agents compete on a deterministic limit order book. You can trade against them or move the market with news.</p>
+            <p class="links"><a href="https://udeshi-markets.vercel.app/">Open the market</a> <a href="https://github.com/luvudeshi/udeshi-markets">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://odysseydojo.club" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/odyssey-dojo.jpg" width="1280" height="720" alt=""></a>
+          <div class="text">
+            <h3>Odyssey Dojo</h3>
+            <p class="role">Best Use of Tiger Data, HackUTA 2026</p>
+            <p>A browser fighting game that teaches self-defense. Pose tracking grades your blocks, dodges and strikes, alone or in online rooms.</p>
+            <p class="links"><a href="https://odysseydojo.club">Play Odyssey Dojo</a> <a href="https://github.com/luvudeshi/odyssey-dojo">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/cough.svg" width="640" height="400" alt=""></a>
+          <div class="text">
+            <h3>Respiratory Disease Detection</h3>
+            <p class="role">Best Biomedical Hack, HackTJ 12.0</p>
+            <p>Low-cost tuberculosis screening from the sound of a cough. An Arduino microphone follows your mouth by webcam and a trained model scores what it hears.</p>
+            <p class="links"><a href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://ghost-snap-nine.vercel.app" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/ghost-snap.jpg" width="1400" height="875" alt=""></a>
+          <div class="text">
+            <h3>Ghost Snap</h3>
+            <p class="role">Transformer Model Trained on NFL Tracking Data</p>
+            <p>A what-if engine for pass plays. Move a defender at the moment of the throw and the model replays the play in your browser.</p>
+            <p class="links"><a href="https://ghost-snap-nine.vercel.app">Change a play</a> <a href="https://github.com/luvudeshi/ghost-snap">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://graphualize.vercel.app" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/graphualize.jpg" width="1400" height="877" alt=""></a>
+          <div class="text">
+            <h3>Graphualize</h3>
+            <p class="role">Graph Theory Workbench</p>
+            <p>Draw a graph and its properties update live. Click a property to see the proof on the graph itself, or step through algorithms such as Dijkstra’s.</p>
+            <p class="links"><a href="https://graphualize.vercel.app">Draw a graph</a> <a href="https://github.com/luvudeshi/graphualize">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://hallowand.vercel.app" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/hallowand.jpg" width="1400" height="933" alt=""></a>
+          <div class="text">
+            <h3>Hallowand</h3>
+            <p class="role">Phone Motion Controller for the Web</p>
+            <p>Turns any phone into a motion controller for any web page. Scan a QR code and tilt to steer, with no app to install.</p>
+            <p class="links"><a href="https://hallowand.vercel.app">Play Hallowand</a> <a href="https://github.com/luvudeshi/hallowand">Source code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://github.com/luvudeshi/amber-qnx" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/amber.jpg" width="1400" height="875" alt=""></a>
+          <div class="text">
+            <h3>Amber</h3>
+            <p class="role">Crash Data Recorder Built on QNX 8.0</p>
+            <p>Designed to seal a crash record within 100 milliseconds. In 110 tests that cut the power mid-crash, no record was corrupted.</p>
+            <p class="links"><a href="https://github.com/luvudeshi/amber-qnx">Source code</a></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="wrap"><p class="also"><a href="https://github.com/luvudeshi?tab=repositories">See more on GitHub</a></p></div>
+  </section>
+
+  <section id="research" class="band">
+    <div class="carousel" aria-roledescription="carousel" aria-label="Research">
+      <div class="wrap head">
+        <h2>Research</h2>
+        <div class="controls" hidden>
+          <div class="dots"></div>
+          <button type="button" class="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button type="button" class="pause" aria-label="Pause rotation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M9 6l9 6-9 6z"/></svg></button>
+        </div>
+      </div>
+      <ul class="track">
+        <li class="slide">
+          <a class="shot" href="/papers/unitary-zubrilina-numbers.pdf" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/divisor-range.png" width="1800" height="1240" alt=""></a>
+          <div class="text">
+            <h3>Counterexamples to two monotonicity conjectures on ranges of divisor functions and examples of unitary Zubrilina numbers</h3>
+            <p class="role">Luv Udeshi, December 2026</p>
+            <p>Disproves a conjecture of Defant and one of Achenjang and Berger. The results are formally verified in Lean 4.</p>
+            <p class="links"><a href="/papers/unitary-zubrilina-numbers.pdf">Read the paper</a> <a href="https://github.com/luvudeshi/divisor-function-ranges">Lean proofs and code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <a class="shot" href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf" tabindex="-1" aria-hidden="true"><img loading="lazy" src="images/circuit.svg" width="640" height="440" alt=""></a>
+          <div class="text">
+            <h3>Extending CC<sup>0</sup> circuit upper bounds beyond symmetric functions</h3>
+            <p class="role">Luv Udeshi and Brynmor Chapman, MIT PRIMES-USA, 2025 to 2026</p>
+            <p>Proves new upper bounds on the size of counting circuits. I was one of about 40 students chosen nationwide, and presented this work at the PRIMES Conference in October 2025.</p>
+            <p class="links"><a href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf">Read the paper</a> <a href="https://github.com/luvudeshi/CC0-circuit-construction">Circuit search code</a></p>
+          </div>
+        </li>
+        <li class="slide">
+          <div class="shot"><img loading="lazy" src="images/elliptic.svg" width="640" height="440" alt=""></div>
+          <div class="text">
+            <h3>Quantum circuits for elliptic curves</h3>
+            <p class="role">Senior Research Project, TJ Quantum Lab</p>
+            <p>Designed quantum circuits for elliptic curve group operations across several curve models, and simulated the arithmetic.</p>
+          </div>
+        </li>
+        <li class="slide">
+          <div class="shot"><img loading="lazy" src="images/young.svg" width="640" height="440" alt=""></div>
+          <div class="text">
+            <h3>Representation theory</h3>
+            <p class="role">UT Austin Math Directed Reading Program</p>
+            <p>Studied abstract algebra and representation theory with a PhD mentor.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="awards" class="wrap">
+    <h2>Awards</h2>
+    <ul class="awards">
+      <li>
+        <img loading="lazy" src="images/logos/hacktx.png" width="300" height="291" alt="HackTX">
+        <h3>HackTX 2026 Grand Prize</h3>
+        <p>First Place Overall</p>
+      </li>
+      <li>
+        <img loading="lazy" src="images/logos/maa.png" width="640" height="197" alt="Mathematical Association of America">
+        <h3>USA Mathematical Olympiad</h3>
+        <p>USAMO Qualifier, 5× AIME Qualifier</p>
+      </li>
+      <li>
+        <img loading="lazy" src="images/logos/aapt.png" width="600" height="91" alt="American Association of Physics Teachers">
+        <h3>USA Physics Olympiad</h3>
+        <p>2× USAPhO Qualifier</p>
+      </li>
+      <li>
+        <img loading="lazy" src="images/logos/ut.png" width="300" height="440" alt="University of Texas at Austin">
+        <h3>Parrish Computer Science Scholarship</h3>
+        <p>One Turing Scholar a Year</p>
+      </li>
+      <li>
+        <img loading="lazy" src="images/logos/mitit.png" width="260" height="260" alt="">
+        <h3>MIT Informatics Tournament</h3>
+        <p>3rd Place</p>
+      </li>
+      <li>
+        <span class="mark" aria-hidden="true">USACO</span>
+        <h3>USA Computing Olympiad</h3>
+        <p>Gold Division</p>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div>
+      <p class="mail"><a href="mailto:luv.udeshi@gmail.com">luv.udeshi@gmail.com</a></p>
+      <p class="links"><a href="https://www.linkedin.com/in/luv-udeshi/">LinkedIn</a> <a href="https://github.com/luvudeshi">GitHub</a> <a href="https://devpost.com/luv-udeshi">Devpost</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
