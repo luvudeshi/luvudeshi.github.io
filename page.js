@@ -153,11 +153,33 @@ for (const root of document.querySelectorAll(".carousel")) {
 }
 
 // Bar: appears after the opening and marks the current section.
+// On phones it is always there and holds the menu.
 const bar = document.getElementById("bar");
+const menu = bar.querySelector(".menu");
+const phone = matchMedia("(max-width: 43.99rem)");
+let opening = true;
+const showBar = () => {
+  bar.classList.toggle("on", !opening);
+  bar.inert = opening && !phone.matches;
+};
 new IntersectionObserver(([e]) => {
-  bar.classList.toggle("on", !e.isIntersecting);
-  bar.inert = e.isIntersecting;
+  opening = e.isIntersecting;
+  showBar();
 }, { rootMargin: "-80px 0px 0px" }).observe(document.getElementById("top"));
+
+const openMenu = (on) => {
+  bar.classList.toggle("open", on);
+  menu.setAttribute("aria-expanded", on);
+};
+menu.addEventListener("click", () => openMenu(!bar.classList.contains("open")));
+bar.querySelector("nav").addEventListener("click", (e) => { if (e.target.closest("a")) openMenu(false); });
+document.addEventListener("click", (e) => { if (!bar.contains(e.target)) openMenu(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape" || !bar.classList.contains("open")) return;
+  openMenu(false);
+  menu.focus();
+});
+phone.addEventListener("change", () => { openMenu(false); showBar(); });
 
 const links = [...bar.querySelectorAll("nav a")];
 const spy = new IntersectionObserver((entries) => {
